@@ -1,0 +1,22 @@
+{
+  "name": "sha1hulud-scanner-ui",
+  "version": "1.0.0",
+  "description": "Enhanced Sha1-Hulud Scanner with beautiful CLI UI",
+  "main": "src/scanner.js",
+  "bin": {
+    "sha1hulud-scan": "./bin/scanner.js"
+  },
+  "scripts": {
+    "start": "node bin/scanner.js",
+    "test": "node bin/scanner.js ."
+  },
+  "keywords": [
+    "security",
+    "scanner",
+    "cli",
+    "ui"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
