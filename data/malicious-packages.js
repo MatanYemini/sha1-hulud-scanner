@@ -1,11 +1,9 @@
 // Malicious packages from SHA1HULUD campaign
-// Source: https://helixguard.ai/blog/malicious-sha1hulud-2025-11-24
-// Last updated: 2025-11-24
-// Total unique packages: 622
-// Total malicious versions: 860
+// Source: https://github.com/wiz-sec-public/wiz-research-iocs
+// Generated at: 2025-11-27T16:28:23.472Z
+// Total unique packages: 795
 
 module.exports = {
-  // Map of package names to their malicious version(s)
   packageVersions: {
   "02-echo": [
     "0.0.7"
@@ -76,8 +74,30 @@ module.exports = {
   "@actbase/react-native-tiktok": [
     "1.1.3"
   ],
+  "@afetcan/api": [
+    "0.0.13"
+  ],
+  "@afetcan/storage": [
+    "0.0.27"
+  ],
   "@alaan/s2s-auth": [
     "2.0.3"
+  ],
+  "@alexadark/amadeus-api": [
+    "1.0.4"
+  ],
+  "@alexadark/gatsby-theme-events": [
+    "1.0.1"
+  ],
+  "@alexadark/gatsby-theme-wordpress-blog": [
+    "2.0.1"
+  ],
+  "@alexadark/reusable-functions": [
+    "1.5.1"
+  ],
+  "@alexcolls/nuxt-socket.io": [
+    "0.0.7",
+    "0.0.8"
   ],
   "@alexcolls/nuxt-ux": [
     "0.6.1",
@@ -110,8 +130,8 @@ module.exports = {
     "0.6.6"
   ],
   "@asyncapi/cli": [
-    "4.1.2",
-    "4.1.3"
+    "4.1.3",
+    "4.1.2"
   ],
   "@asyncapi/converter": [
     "1.6.3",
@@ -122,12 +142,12 @@ module.exports = {
     "0.5.2"
   ],
   "@asyncapi/dotnet-rabbitmq-template": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "@asyncapi/edavisualiser": [
-    "1.2.1",
-    "1.2.2"
+    "1.2.2",
+    "1.2.1"
   ],
   "@asyncapi/generator": [
     "2.8.5",
@@ -142,13 +162,15 @@ module.exports = {
     "0.2.2"
   ],
   "@asyncapi/generator-react-sdk": [
-    "1.1.4",
-    "1.1.5"
+    "1.1.5",
+    "1.1.4"
   ],
   "@asyncapi/go-watermill-template": [
+    "0.2.77",
     "0.2.76"
   ],
   "@asyncapi/html-template": [
+    "3.3.2",
     "3.3.3"
   ],
   "@asyncapi/java-spring-cloud-stream-template": [
@@ -156,12 +178,12 @@ module.exports = {
     "0.13.6"
   ],
   "@asyncapi/java-spring-template": [
-    "1.6.1",
-    "1.6.2"
+    "1.6.2",
+    "1.6.1"
   ],
   "@asyncapi/java-template": [
-    "0.3.5",
-    "0.3.6"
+    "0.3.6",
+    "0.3.5"
   ],
   "@asyncapi/keeper": [
     "0.0.2",
@@ -172,19 +194,20 @@ module.exports = {
     "1.6.9"
   ],
   "@asyncapi/modelina": [
-    "5.10.3"
+    "5.10.3",
+    "5.10.2"
   ],
   "@asyncapi/modelina-cli": [
-    "5.10.2",
-    "5.10.3"
+    "5.10.3",
+    "5.10.2"
   ],
   "@asyncapi/multi-parser": [
     "2.2.1",
     "2.2.2"
   ],
   "@asyncapi/nodejs-template": [
-    "3.0.5",
-    "3.0.6"
+    "3.0.6",
+    "3.0.5"
   ],
   "@asyncapi/nodejs-ws-template": [
     "0.10.1",
@@ -199,8 +222,8 @@ module.exports = {
     "3.0.26"
   ],
   "@asyncapi/optimizer": [
-    "1.0.5",
-    "1.0.6"
+    "1.0.6",
+    "1.0.5"
   ],
   "@asyncapi/parser": [
     "3.4.1",
@@ -211,37 +234,42 @@ module.exports = {
     "0.1.2"
   ],
   "@asyncapi/problem": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "@asyncapi/protobuf-schema-parser": [
     "3.5.2",
-    "3.5.3",
-    "3.6.1"
+    "3.6.1",
+    "3.5.3"
   ],
   "@asyncapi/python-paho-template": [
-    "0.2.14",
-    "0.2.15"
+    "0.2.15",
+    "0.2.14"
   ],
   "@asyncapi/react-component": [
-    "2.6.6",
-    "2.6.7"
+    "2.6.7",
+    "2.6.6"
   ],
   "@asyncapi/server-api": [
     "0.16.24",
     "0.16.25"
   ],
   "@asyncapi/specs": [
+    "6.9.1",
+    "6.10.1",
     "6.8.3",
-    "6.9.1"
+    "6.8.2"
   ],
   "@asyncapi/studio": [
-    "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.2"
   ],
   "@asyncapi/web-component": [
-    "2.6.6",
-    "2.6.7"
+    "2.6.7",
+    "2.6.6"
+  ],
+  "@bdkinc/knex-ibmi": [
+    "0.5.7"
   ],
   "@browserbasehq/bb9": [
     "1.2.21"
@@ -267,6 +295,9 @@ module.exports = {
   "@caretive/caret-cli": [
     "0.0.2"
   ],
+  "@chtijs/eslint-config": [
+    "1.0.1"
+  ],
   "@clausehq/flows-step-httprequest": [
     "0.1.14"
   ],
@@ -281,6 +312,9 @@ module.exports = {
   ],
   "@clausehq/flows-step-taskscreateurl": [
     "0.1.14"
+  ],
+  "@cllbk/ghl": [
+    "1.3.1"
   ],
   "@commute/bloom": [
     "1.0.3"
@@ -439,12 +473,15 @@ module.exports = {
     "1.10.2"
   ],
   "@everreal/react-charts": [
-    "2.0.2"
+    "2.0.2",
+    "2.0.1"
   ],
   "@everreal/validate-esmoduleinterop-imports": [
-    "1.4.5"
+    "1.4.5",
+    "1.4.4"
   ],
   "@everreal/web-analytics": [
+    "0.0.1",
     "0.0.2"
   ],
   "@faq-component/core": [
@@ -477,14 +514,39 @@ module.exports = {
   "@hover-design/react": [
     "0.2.1"
   ],
+  "@huntersofbook/auth-vue": [
+    "0.4.2"
+  ],
+  "@huntersofbook/core": [
+    "0.5.1"
+  ],
+  "@huntersofbook/core-nuxt": [
+    "0.4.2"
+  ],
+  "@huntersofbook/form-naiveui": [
+    "0.5.1"
+  ],
+  "@huntersofbook/i18n": [
+    "0.8.2"
+  ],
+  "@huntersofbook/ui": [
+    "0.5.1"
+  ],
+  "@hyperlook/telemetry-sdk": [
+    "1.0.19"
+  ],
   "@ifelsedeveloper/protocol-contracts-svm-idl": [
-    "0.1.2"
+    "0.1.2",
+    "0.1.3"
   ],
   "@ifings/design-system": [
     "4.9.2"
   ],
   "@ifings/metatron3": [
     "0.1.5"
+  ],
+  "@jayeshsadhwani/telemetry-sdk": [
+    "1.0.14"
   ],
   "@kvytech/cli": [
     "0.0.7"
@@ -542,6 +604,9 @@ module.exports = {
   "@livecms/nuxt-live-edit": [
     "1.9.2"
   ],
+  "@lokeswari-satyanarayanan/rn-zustand-expo-template": [
+    "1.0.9"
+  ],
   "@louisle2/core": [
     "1.0.1"
   ],
@@ -551,26 +616,180 @@ module.exports = {
   "@lpdjs/firestore-repo-service": [
     "1.0.1"
   ],
+  "@lui-ui/lui-nuxt": [
+    "0.1.1"
+  ],
+  "@lui-ui/lui-tailwindcss": [
+    "0.1.2"
+  ],
+  "@lui-ui/lui-vue": [
+    "1.0.13"
+  ],
   "@markvivanco/app-version-checker": [
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "@mcp-use/cli": [
-    "2.2.6",
-    "2.2.7"
+    "2.2.7",
+    "2.2.6"
   ],
   "@mcp-use/inspector": [
-    "0.6.2",
-    "0.6.3"
+    "0.6.3",
+    "0.6.2"
   ],
   "@mcp-use/mcp-use": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
+  ],
+  "@micado-digital/stadtmarketing-kufstein-external": [
+    "1.9.1"
+  ],
+  "@mizzle-dev/orm": [
+    "0.0.2"
+  ],
+  "@mparpaillon/connector-parse": [
+    "1.0.1"
+  ],
+  "@mparpaillon/imagesloaded": [
+    "4.1.2"
+  ],
+  "@mparpaillon/page": [
+    "1.0.1"
   ],
   "@ntnx/passport-wso2": [
     "0.0.3"
   ],
   "@ntnx/t": [
     "0.0.101"
+  ],
+  "@oku-ui/accordion": [
+    "0.6.2"
+  ],
+  "@oku-ui/alert-dialog": [
+    "0.6.2"
+  ],
+  "@oku-ui/arrow": [
+    "0.6.2"
+  ],
+  "@oku-ui/aspect-ratio": [
+    "0.6.2"
+  ],
+  "@oku-ui/avatar": [
+    "0.6.2"
+  ],
+  "@oku-ui/checkbox": [
+    "0.6.3"
+  ],
+  "@oku-ui/collapsible": [
+    "0.6.2"
+  ],
+  "@oku-ui/collection": [
+    "0.6.2"
+  ],
+  "@oku-ui/dialog": [
+    "0.6.2"
+  ],
+  "@oku-ui/direction": [
+    "0.6.2"
+  ],
+  "@oku-ui/dismissable-layer": [
+    "0.6.2"
+  ],
+  "@oku-ui/focus-guards": [
+    "0.6.2"
+  ],
+  "@oku-ui/focus-scope": [
+    "0.6.2"
+  ],
+  "@oku-ui/hover-card": [
+    "0.6.2"
+  ],
+  "@oku-ui/label": [
+    "0.6.2"
+  ],
+  "@oku-ui/menu": [
+    "0.6.2"
+  ],
+  "@oku-ui/motion": [
+    "0.4.4"
+  ],
+  "@oku-ui/motion-nuxt": [
+    "0.2.2"
+  ],
+  "@oku-ui/popover": [
+    "0.6.2"
+  ],
+  "@oku-ui/popper": [
+    "0.6.2"
+  ],
+  "@oku-ui/portal": [
+    "0.6.2"
+  ],
+  "@oku-ui/presence": [
+    "0.6.2"
+  ],
+  "@oku-ui/primitive": [
+    "0.6.2"
+  ],
+  "@oku-ui/primitives": [
+    "0.7.9"
+  ],
+  "@oku-ui/primitives-nuxt": [
+    "0.3.1"
+  ],
+  "@oku-ui/progress": [
+    "0.6.2"
+  ],
+  "@oku-ui/provide": [
+    "0.6.2"
+  ],
+  "@oku-ui/radio-group": [
+    "0.6.2"
+  ],
+  "@oku-ui/roving-focus": [
+    "0.6.2"
+  ],
+  "@oku-ui/scroll-area": [
+    "0.6.2"
+  ],
+  "@oku-ui/separator": [
+    "0.6.2"
+  ],
+  "@oku-ui/slider": [
+    "0.6.2"
+  ],
+  "@oku-ui/slot": [
+    "0.6.2"
+  ],
+  "@oku-ui/switch": [
+    "0.6.2"
+  ],
+  "@oku-ui/tabs": [
+    "0.6.2"
+  ],
+  "@oku-ui/toast": [
+    "0.6.2"
+  ],
+  "@oku-ui/toggle": [
+    "0.6.2"
+  ],
+  "@oku-ui/toggle-group": [
+    "0.6.2"
+  ],
+  "@oku-ui/toolbar": [
+    "0.6.2"
+  ],
+  "@oku-ui/tooltip": [
+    "0.6.2"
+  ],
+  "@oku-ui/use-composable": [
+    "0.6.2"
+  ],
+  "@oku-ui/utils": [
+    "0.6.2"
+  ],
+  "@oku-ui/visually-hidden": [
+    "0.6.2"
   ],
   "@orbitgtbelgium/mapbox-gl-draw-cut-polygon-mode": [
     "2.0.5"
@@ -589,6 +808,21 @@ module.exports = {
   ],
   "@osmanekrem/error-handler": [
     "1.2.2"
+  ],
+  "@pergel/cli": [
+    "0.11.1"
+  ],
+  "@pergel/module-box": [
+    "0.6.1"
+  ],
+  "@pergel/module-graphql": [
+    "0.6.1"
+  ],
+  "@pergel/module-ui": [
+    "0.0.9"
+  ],
+  "@pergel/nuxt": [
+    "0.25.5"
   ],
   "@posthog/agent": [
     "1.24.1"
@@ -758,68 +992,84 @@ module.exports = {
   "@posthog/zendesk-plugin": [
     "0.0.8"
   ],
+  "@postman/aether-icons": [
+    "2.23.2",
+    "2.23.3",
+    "2.23.4"
+  ],
   "@postman/csv-parse": [
     "4.0.3",
-    "4.0.5"
+    "4.0.5",
+    "4.0.4"
   ],
   "@postman/final-node-keytar": [
+    "7.9.3",
     "7.9.1",
-    "7.9.2",
-    "7.9.3"
+    "7.9.2"
   ],
   "@postman/mcp-ui-client": [
-    "5.5.1",
-    "5.5.3"
+    "5.5.2",
+    "5.5.3",
+    "5.5.1"
   ],
   "@postman/node-keytar": [
     "7.9.4",
+    "7.9.5",
     "7.9.6"
   ],
   "@postman/pm-bin-linux-x64": [
     "1.24.3",
-    "1.24.4",
-    "1.24.5"
+    "1.24.5",
+    "1.24.4"
   ],
   "@postman/pm-bin-macos-arm64": [
     "1.24.3",
-    "1.24.5"
+    "1.24.5",
+    "1.24.4"
   ],
   "@postman/pm-bin-macos-x64": [
     "1.24.3",
-    "1.24.5"
+    "1.24.5",
+    "1.24.4"
   ],
   "@postman/pm-bin-windows-x64": [
     "1.24.3",
-    "1.24.5"
+    "1.24.5",
+    "1.24.4"
   ],
   "@postman/postman-collection-fork": [
     "4.3.3",
-    "4.3.5"
+    "4.3.5",
+    "4.3.4"
   ],
   "@postman/postman-mcp-cli": [
-    "1.0.3",
     "1.0.4",
-    "1.0.5"
+    "1.0.5",
+    "1.0.3"
   ],
   "@postman/postman-mcp-server": [
+    "2.4.12",
     "2.4.10",
-    "2.4.12"
+    "2.4.11"
   ],
   "@postman/pretty-ms": [
-    "6.1.1",
     "6.1.2",
-    "6.1.3"
+    "6.1.3",
+    "6.1.1"
   ],
   "@postman/secret-scanner-wasm": [
+    "2.1.4",
     "2.1.3",
-    "2.1.4"
+    "2.1.2"
   ],
   "@postman/tunnel-agent": [
     "0.6.5",
-    "0.6.7"
+    "0.6.7",
+    "0.6.6"
   ],
   "@postman/wdio-allure-reporter": [
     "0.0.7",
+    "0.0.8",
     "0.0.9"
   ],
   "@postman/wdio-junit-reporter": [
@@ -829,6 +1079,21 @@ module.exports = {
   ],
   "@pradhumngautam/common-app": [
     "1.0.2"
+  ],
+  "@productdevbook/animejs-vue": [
+    "0.2.1"
+  ],
+  "@productdevbook/auth": [
+    "0.2.2"
+  ],
+  "@productdevbook/chatwoot": [
+    "2.0.1"
+  ],
+  "@productdevbook/motion": [
+    "1.0.4"
+  ],
+  "@productdevbook/ts-i18n": [
+    "1.4.2"
   ],
   "@pruthvi21/use-debounce": [
     "1.0.3"
@@ -866,6 +1131,15 @@ module.exports = {
   "@relyt/claude-context-mcp": [
     "0.1.1"
   ],
+  "@relyt/mcp-server-relytone": [
+    "0.0.3"
+  ],
+  "@sameepsi/sor": [
+    "1.0.3"
+  ],
+  "@sameepsi/sor2": [
+    "2.0.2"
+  ],
   "@seezo/sdr-mcp-server": [
     "0.0.5"
   ],
@@ -880,6 +1154,36 @@ module.exports = {
   ],
   "@seung-ju/react-native-action-sheet": [
     "0.2.1"
+  ],
+  "@silgi/better-auth": [
+    "0.8.1"
+  ],
+  "@silgi/drizzle": [
+    "0.8.4"
+  ],
+  "@silgi/ecosystem": [
+    "0.7.6"
+  ],
+  "@silgi/graphql": [
+    "0.7.15"
+  ],
+  "@silgi/module-builder": [
+    "0.8.8"
+  ],
+  "@silgi/openapi": [
+    "0.7.4"
+  ],
+  "@silgi/permission": [
+    "0.6.8"
+  ],
+  "@silgi/ratelimit": [
+    "0.2.1"
+  ],
+  "@silgi/scalar": [
+    "0.6.2"
+  ],
+  "@silgi/yoga": [
+    "0.7.1"
   ],
   "@sme-ui/aoma-vevasound-metadata-lib": [
     "0.1.3"
@@ -907,8 +1211,23 @@ module.exports = {
     "2.0.3"
   ],
   "@tiaanduplessis/react-progressbar": [
-    "1.0.1",
+    "1.0.2",
+    "1.0.1"
+  ],
+  "@trackstar/angular-trackstar-link": [
     "1.0.2"
+  ],
+  "@trackstar/react-trackstar-link": [
+    "2.0.21"
+  ],
+  "@trackstar/react-trackstar-link-upgrade": [
+    "1.1.10"
+  ],
+  "@trackstar/test-angular-package": [
+    "0.0.9"
+  ],
+  "@trackstar/test-package": [
+    "1.1.5"
   ],
   "@trefox/sleekshop-js": [
     "0.1.6"
@@ -987,10 +1306,14 @@ module.exports = {
     "0.6.7",
     "0.6.8"
   ],
+  "@viapip/eslint-config": [
+    "0.2.4"
+  ],
   "@vishadtyagi/full-year-calendar": [
     "0.1.11"
   ],
   "@voiceflow/alexa-types": [
+    "2.15.60",
     "2.15.61"
   ],
   "@voiceflow/anthropic": [
@@ -998,29 +1321,31 @@ module.exports = {
     "0.4.5"
   ],
   "@voiceflow/api-sdk": [
-    "3.28.59"
+    "3.28.59",
+    "3.28.58"
   ],
   "@voiceflow/backend-utils": [
     "5.0.1",
     "5.0.2"
   ],
   "@voiceflow/base-types": [
-    "2.136.2",
-    "2.136.3"
+    "2.136.3",
+    "2.136.2"
   ],
   "@voiceflow/body-parser": [
-    "1.21.2",
-    "1.21.3"
+    "1.21.3",
+    "1.21.2"
   ],
   "@voiceflow/chat-types": [
-    "2.14.58",
-    "2.14.59"
+    "2.14.59",
+    "2.14.58"
   ],
   "@voiceflow/circleci-config-sdk-orb-import": [
     "0.2.1",
     "0.2.2"
   ],
   "@voiceflow/commitlint-config": [
+    "2.6.2",
     "2.6.1"
   ],
   "@voiceflow/common": [
@@ -1028,16 +1353,16 @@ module.exports = {
     "8.9.2"
   ],
   "@voiceflow/default-prompt-wrappers": [
-    "1.7.3",
-    "1.7.4"
+    "1.7.4",
+    "1.7.3"
   ],
   "@voiceflow/dependency-cruiser-config": [
     "1.8.11",
     "1.8.12"
   ],
   "@voiceflow/dtos-interact": [
-    "1.40.1",
-    "1.40.2"
+    "1.40.2",
+    "1.40.1"
   ],
   "@voiceflow/encryption": [
     "0.3.2",
@@ -1048,8 +1373,8 @@ module.exports = {
     "7.16.5"
   ],
   "@voiceflow/eslint-plugin": [
-    "1.6.1",
-    "1.6.2"
+    "1.6.2",
+    "1.6.1"
   ],
   "@voiceflow/exception": [
     "1.10.1",
@@ -1064,105 +1389,115 @@ module.exports = {
     "3.2.23"
   ],
   "@voiceflow/git-branch-check": [
-    "1.4.3"
+    "1.4.3",
+    "1.4.4"
   ],
   "@voiceflow/google-dfes-types": [
     "2.17.12",
     "2.17.13"
   ],
   "@voiceflow/google-types": [
+    "2.21.12",
     "2.21.13"
   ],
   "@voiceflow/husky-config": [
+    "1.3.2",
     "1.3.1"
   ],
   "@voiceflow/logger": [
-    "2.4.2",
-    "2.4.3"
+    "2.4.3",
+    "2.4.2"
   ],
   "@voiceflow/metrics": [
-    "1.5.1",
-    "1.5.2"
+    "1.5.2",
+    "1.5.1"
   ],
   "@voiceflow/natural-language-commander": [
     "0.5.2",
     "0.5.3"
   ],
   "@voiceflow/nestjs-common": [
-    "2.75.2",
-    "2.75.3"
+    "2.75.3",
+    "2.75.2"
   ],
   "@voiceflow/nestjs-mongodb": [
-    "1.3.1",
-    "1.3.2"
+    "1.3.2",
+    "1.3.1"
   ],
   "@voiceflow/nestjs-rate-limit": [
     "1.3.2",
     "1.3.3"
   ],
   "@voiceflow/nestjs-redis": [
-    "1.3.1",
-    "1.3.2"
+    "1.3.2",
+    "1.3.1"
   ],
   "@voiceflow/nestjs-timeout": [
+    "1.3.2",
     "1.3.1"
   ],
   "@voiceflow/npm-package-json-lint-config": [
+    "1.1.2",
     "1.1.1"
   ],
   "@voiceflow/openai": [
-    "3.2.2",
-    "3.2.3"
+    "3.2.3",
+    "3.2.2"
   ],
   "@voiceflow/pino": [
-    "6.11.3",
-    "6.11.4"
+    "6.11.4",
+    "6.11.3"
   ],
   "@voiceflow/pino-pretty": [
     "4.4.1",
     "4.4.2"
   ],
   "@voiceflow/prettier-config": [
-    "1.10.1"
+    "1.10.1",
+    "1.10.2"
   ],
   "@voiceflow/react-chat": [
+    "1.65.3",
     "1.65.4"
   ],
   "@voiceflow/runtime": [
-    "1.29.1",
-    "1.29.2"
+    "1.29.2",
+    "1.29.1"
   ],
   "@voiceflow/runtime-client-js": [
     "1.17.2",
     "1.17.3"
   ],
   "@voiceflow/sdk-runtime": [
-    "1.43.1",
-    "1.43.2"
+    "1.43.2",
+    "1.43.1"
   ],
   "@voiceflow/secrets-provider": [
-    "1.9.2"
+    "1.9.2",
+    "1.9.3"
   ],
   "@voiceflow/semantic-release-config": [
+    "1.4.2",
     "1.4.1"
   ],
   "@voiceflow/serverless-plugin-typescript": [
-    "2.1.7",
-    "2.1.8"
+    "2.1.8",
+    "2.1.7"
   ],
   "@voiceflow/slate-serializer": [
-    "1.7.3",
-    "1.7.4"
+    "1.7.4",
+    "1.7.3"
   ],
   "@voiceflow/stitches-react": [
-    "2.3.2",
-    "2.3.3"
+    "2.3.3",
+    "2.3.2"
   ],
   "@voiceflow/storybook-config": [
-    "1.2.2",
-    "1.2.3"
+    "1.2.3",
+    "1.2.2"
   ],
   "@voiceflow/stylelint-config": [
+    "1.1.2",
     "1.1.1"
   ],
   "@voiceflow/test-common": [
@@ -1170,16 +1505,19 @@ module.exports = {
     "2.1.2"
   ],
   "@voiceflow/tsconfig": [
-    "1.12.1"
+    "1.12.1",
+    "1.12.2"
   ],
   "@voiceflow/tsconfig-paths": [
-    "1.1.4",
-    "1.1.5"
+    "1.1.5",
+    "1.1.4"
   ],
   "@voiceflow/utils-designer": [
-    "1.74.20"
+    "1.74.20",
+    "1.74.19"
   ],
   "@voiceflow/verror": [
+    "1.1.5",
     "1.1.4"
   ],
   "@voiceflow/vite-config": [
@@ -1187,8 +1525,8 @@ module.exports = {
     "2.6.3"
   ],
   "@voiceflow/vitest-config": [
-    "1.10.2",
-    "1.10.3"
+    "1.10.3",
+    "1.10.2"
   ],
   "@voiceflow/voice-types": [
     "2.10.58",
@@ -1202,55 +1540,58 @@ module.exports = {
     "1.7.18",
     "1.7.19"
   ],
+  "@vucod/email": [
+    "0.0.3"
+  ],
   "@zapier/ai-actions": [
     "0.1.18",
     "0.1.19",
     "0.1.20"
   ],
   "@zapier/ai-actions-react": [
-    "0.1.12",
     "0.1.13",
+    "0.1.12",
     "0.1.14"
   ],
   "@zapier/babel-preset-zapier": [
-    "6.4.1",
     "6.4.2",
+    "6.4.1",
     "6.4.3"
   ],
   "@zapier/browserslist-config-zapier": [
-    "1.0.3",
     "1.0.4",
-    "1.0.5"
+    "1.0.5",
+    "1.0.3"
   ],
   "@zapier/eslint-plugin-zapier": [
+    "11.0.5",
     "11.0.3",
-    "11.0.4",
-    "11.0.5"
+    "11.0.4"
   ],
   "@zapier/mcp-integration": [
+    "3.0.3",
     "3.0.1",
-    "3.0.2",
-    "3.0.3"
+    "3.0.2"
   ],
   "@zapier/secret-scrubber": [
+    "1.1.5",
     "1.1.3",
-    "1.1.4",
-    "1.1.5"
+    "1.1.4"
   ],
   "@zapier/spectral-api-ruleset": [
-    "1.9.1",
+    "1.9.3",
     "1.9.2",
-    "1.9.3"
+    "1.9.1"
   ],
   "@zapier/stubtree": [
-    "0.1.2",
+    "0.1.4",
     "0.1.3",
-    "0.1.4"
+    "0.1.2"
   ],
   "@zapier/zapier-sdk": [
-    "0.15.5",
+    "0.15.7",
     "0.15.6",
-    "0.15.7"
+    "0.15.5"
   ],
   "ai-crowl-shield": [
     "1.0.7"
@@ -1258,9 +1599,12 @@ module.exports = {
   "arc-cli-fc": [
     "1.0.1"
   ],
+  "asciitranslator": [
+    "1.0.3"
+  ],
   "asyncapi-preview": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "atrix": [
     "1.0.1"
@@ -1271,16 +1615,22 @@ module.exports = {
   "automation_model": [
     "1.0.491"
   ],
+  "avvvatars-vue": [
+    "1.1.2"
+  ],
   "axios-builder": [
     "1.2.1"
   ],
   "axios-cancelable": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "axios-timed": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
+  ],
+  "babel-preset-kinvey-flex-service": [
+    "0.1.1"
   ],
   "barebones-css": [
     "1.1.3",
@@ -1292,9 +1642,16 @@ module.exports = {
   "best_gpio_controller": [
     "1.0.10"
   ],
+  "better-auth-nuxt": [
+    "0.0.10"
+  ],
+  "better-queue-nedb": [
+    "0.1.5"
+  ],
   "bidirectional-adapter": [
-    "1.2.2",
     "1.2.3",
+    "1.2.2",
+    "1.2.5",
     "1.2.4"
   ],
   "blinqio-executions-cli": [
@@ -1306,14 +1663,17 @@ module.exports = {
   "bool-expressions": [
     "0.1.2"
   ],
+  "buffered-interpolation-babylon6": [
+    "0.2.8"
+  ],
   "bun-plugin-httpfile": [
     "0.1.1"
   ],
   "bytecode-checker-cli": [
     "1.0.10",
-    "1.0.11",
+    "1.0.9",
     "1.0.8",
-    "1.0.9"
+    "1.0.11"
   ],
   "bytes-to-x": [
     "1.0.1"
@@ -1336,6 +1696,9 @@ module.exports = {
   "capacitor-voice-recorder-wav": [
     "6.0.3"
   ],
+  "ceviz": [
+    "0.0.5"
+  ],
   "chrome-extension-downloads": [
     "0.0.3",
     "0.0.4"
@@ -1344,8 +1707,8 @@ module.exports = {
     "1.0.3"
   ],
   "coinmarketcap-api": [
-    "3.1.2",
-    "3.1.3"
+    "3.1.3",
+    "3.1.2"
   ],
   "colors-regex": [
     "2.0.1"
@@ -1354,17 +1717,18 @@ module.exports = {
     "0.5.4"
   ],
   "compare-obj": [
-    "1.1.1",
-    "1.1.2"
+    "1.1.2",
+    "1.1.1"
   ],
   "composite-reducer": [
+    "1.0.4",
+    "1.0.5",
     "1.0.2",
-    "1.0.3",
-    "1.0.4"
+    "1.0.3"
   ],
   "count-it-down": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "cpu-instructions": [
     "0.0.14"
@@ -1373,24 +1737,33 @@ module.exports = {
     "0.1.1"
   ],
   "create-glee-app": [
-    "0.2.2",
-    "0.2.3"
+    "0.2.3",
+    "0.2.2"
   ],
   "create-hardhat3-app": [
-    "1.1.1",
     "1.1.2",
     "1.1.3",
+    "1.1.1",
     "1.1.4"
   ],
+  "create-kinvey-flex-service": [
+    "0.2.1"
+  ],
   "create-mcp-use-app": [
-    "0.5.3",
-    "0.5.4"
+    "0.5.4",
+    "0.5.3"
+  ],
+  "create-silgi": [
+    "0.3.1"
   ],
   "crypto-addr-codec": [
     "0.1.9"
   ],
   "css-dedoupe": [
     "0.1.2"
+  ],
+  "csv-tool-cli": [
+    "1.2.1"
   ],
   "dashboard-empty-state": [
     "1.0.3"
@@ -1404,6 +1777,7 @@ module.exports = {
   "dialogflow-es": [
     "1.1.2",
     "1.1.3",
+    "1.1.1",
     "1.1.4"
   ],
   "discord-bot-server": [
@@ -1422,6 +1796,12 @@ module.exports = {
   "drop-events-on-property-plugin": [
     "0.0.2"
   ],
+  "easypanel-sdk": [
+    "0.3.2"
+  ],
+  "electron-volt": [
+    "0.0.2"
+  ],
   "email-deliverability-tester": [
     "1.1.1"
   ],
@@ -1437,6 +1817,9 @@ module.exports = {
   "esbuild-plugin-httpfile": [
     "0.4.1"
   ],
+  "eslint-config-kinvey-flex-service": [
+    "0.1.1"
+  ],
   "eslint-config-nitpicky": [
     "4.0.1"
   ],
@@ -1450,10 +1833,10 @@ module.exports = {
     "0.8.1"
   ],
   "evm-checkcode-cli": [
-    "1.0.12",
-    "1.0.13",
     "1.0.14",
-    "1.0.15"
+    "1.0.12",
+    "1.0.15",
+    "1.0.13"
   ],
   "exact-ticker": [
     "0.3.5"
@@ -1461,31 +1844,37 @@ module.exports = {
   "expo-audio-session": [
     "0.2.1"
   ],
+  "expo-router-on-rails": [
+    "0.0.4"
+  ],
+  "express-starter-template": [
+    "1.0.10"
+  ],
   "expressos": [
     "1.1.3"
   ],
   "fat-fingered": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "feature-flip": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "firestore-search-engine": [
     "1.2.3"
   ],
   "fittxt": [
-    "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.2"
   ],
   "flapstacks": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "flatten-unflatten": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "formik-error-focus": [
     "2.0.1"
@@ -1493,25 +1882,31 @@ module.exports = {
   "formik-store": [
     "1.0.1"
   ],
+  "frontity-starter-theme": [
+    "1.0.1"
+  ],
   "fuzzy-finder": [
-    "1.0.5",
-    "1.0.6"
+    "1.0.6",
+    "1.0.5"
   ],
   "gate-evm-check-code2": [
-    "2.0.3",
-    "2.0.4",
+    "2.0.6",
     "2.0.5",
-    "2.0.6"
+    "2.0.4",
+    "2.0.3"
   ],
   "gate-evm-tools-test": [
-    "1.0.5",
     "1.0.6",
-    "1.0.7",
-    "1.0.8"
+    "1.0.5",
+    "1.0.8",
+    "1.0.7"
+  ],
+  "gatsby-plugin-antd": [
+    "2.2.1"
   ],
   "gatsby-plugin-cname": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "generator-meteor-stock": [
     "0.1.6"
@@ -1530,14 +1925,15 @@ module.exports = {
     "1.0.5"
   ],
   "go-template": [
-    "0.1.8",
-    "0.1.9"
+    "0.1.9",
+    "0.1.8"
   ],
   "gulp-inject-envs": [
-    "1.2.1",
-    "1.2.2"
+    "1.2.2",
+    "1.2.1"
   ],
   "haufe-axera-api-client": [
+    "0.0.1",
     "0.0.2"
   ],
   "hope-mapboxdraw": [
@@ -1550,8 +1946,8 @@ module.exports = {
     "0.0.5"
   ],
   "httpness": [
-    "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.2"
   ],
   "hyper-fullfacing": [
     "1.0.3"
@@ -1559,9 +1955,21 @@ module.exports = {
   "hyperterm-hipster": [
     "1.0.7"
   ],
+  "ids-css": [
+    "1.5.1"
+  ],
+  "ids-enterprise-mcp-server": [
+    "0.0.2"
+  ],
+  "ids-enterprise-ng": [
+    "20.1.6"
+  ],
+  "ids-enterprise-typings": [
+    "20.1.6"
+  ],
   "image-to-uri": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "insomnia-plugin-random-pick": [
     "1.0.4"
@@ -1585,8 +1993,8 @@ module.exports = {
     "8.0.11"
   ],
   "jacob-zuma": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "jaetut-varit-test": [
     "1.0.2"
@@ -1608,30 +2016,48 @@ module.exports = {
     "2.0.2",
     "2.0.3"
   ],
+  "kinetix-default-token-list": [
+    "1.0.5"
+  ],
+  "kinvey-cli-wrapper": [
+    "0.3.1"
+  ],
+  "kinvey-flex-scripts": [
+    "0.5.1"
+  ],
+  "kns-error-code": [
+    "1.0.8"
+  ],
   "korea-administrative-area-geo-json-util": [
     "1.0.7"
   ],
   "kwami": [
-    "1.5.10",
-    "1.5.9"
+    "1.5.9",
+    "1.5.10"
   ],
   "lang-codes": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "license-o-matic": [
-    "1.2.1",
-    "1.2.2"
+    "1.2.2",
+    "1.2.1"
   ],
   "lint-staged-imagemin": [
-    "1.3.1",
-    "1.3.2"
+    "1.3.2",
+    "1.3.1"
   ],
   "lite-serper-mcp-server": [
     "0.2.2"
   ],
+  "lui-vue-test": [
+    "0.70.9"
+  ],
   "luno-api": [
     "1.2.3"
+  ],
+  "m25-transaction-utils": [
+    "1.1.16"
   ],
   "manual-billing-system-miniapp-api": [
     "1.3.1"
@@ -1674,16 +2100,16 @@ module.exports = {
     "0.2.5"
   ],
   "nanoreset": [
-    "7.0.1",
-    "7.0.2"
+    "7.0.2",
+    "7.0.1"
   ],
   "next-circular-dependency": [
-    "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.2"
   ],
   "next-simple-google-analytics": [
-    "1.1.1",
-    "1.1.2"
+    "1.1.2",
+    "1.1.1"
   ],
   "next-styled-nprogress": [
     "1.0.4",
@@ -1695,14 +2121,30 @@ module.exports = {
   "ngx-wooapi": [
     "12.0.1"
   ],
+  "nitro-graphql": [
+    "1.5.12"
+  ],
+  "nitro-kutu": [
+    "0.1.1"
+  ],
+  "nitrodeploy": [
+    "1.0.8"
+  ],
+  "nitroping": [
+    "0.1.1"
+  ],
   "normal-store": [
-    "1.3.1",
     "1.3.2",
+    "1.3.4",
+    "1.3.1",
     "1.3.3"
   ],
+  "nuxt-keycloak": [
+    "0.2.2"
+  ],
   "obj-to-css": [
-    "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.2"
   ],
   "okta-react-router-6": [
     "5.0.1"
@@ -1735,12 +2177,18 @@ module.exports = {
   "pdf-annotation": [
     "0.0.2"
   ],
+  "pergel": [
+    "0.13.2"
+  ],
+  "pergeltest": [
+    "0.0.25"
+  ],
   "piclite": [
     "1.0.1"
   ],
   "pico-uid": [
-    "1.0.3",
-    "1.0.4"
+    "1.0.4",
+    "1.0.3"
   ],
   "pkg-readme": [
     "1.1.1"
@@ -1755,8 +2203,9 @@ module.exports = {
     "1.297.3"
   ],
   "posthog-node": [
-    "4.18.1",
-    "5.13.3"
+    "5.13.3",
+    "5.11.3",
+    "4.18.1"
   ],
   "posthog-plugin-hello-world": [
     "1.0.1"
@@ -1780,12 +2229,39 @@ module.exports = {
   "puny-req": [
     "1.0.3"
   ],
+  "quickswap-ads-list": [
+    "1.0.33"
+  ],
+  "quickswap-default-staking-list": [
+    "1.0.11"
+  ],
+  "quickswap-default-staking-list-address": [
+    "1.0.55"
+  ],
+  "quickswap-default-token-list": [
+    "1.5.16"
+  ],
+  "quickswap-router-sdk": [
+    "1.0.1"
+  ],
+  "quickswap-sdk": [
+    "3.0.44"
+  ],
+  "quickswap-smart-order-router": [
+    "1.0.1"
+  ],
+  "quickswap-token-lists": [
+    "1.0.3"
+  ],
+  "quickswap-v2-sdk": [
+    "2.0.1"
+  ],
   "ra-auth-firebase": [
     "1.0.3"
   ],
   "ra-data-firebase": [
-    "1.0.7",
-    "1.0.8"
+    "1.0.8",
+    "1.0.7"
   ],
   "react-component-taggers": [
     "0.1.9"
@@ -1804,12 +2280,12 @@ module.exports = {
     "3.0.2"
   ],
   "react-jam-icons": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "react-keycloak-context": [
-    "1.0.8",
-    "1.0.9"
+    "1.0.9",
+    "1.0.8"
   ],
   "react-library-setup": [
     "0.0.6"
@@ -1818,35 +2294,35 @@ module.exports = {
     "1.0.2"
   ],
   "react-micromodal.js": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "react-native-datepicker-modal": [
-    "1.3.1",
-    "1.3.2"
+    "1.3.2",
+    "1.3.1"
   ],
   "react-native-email": [
     "2.1.1",
     "2.1.2"
   ],
   "react-native-fetch": [
-    "2.0.1",
-    "2.0.2"
+    "2.0.2",
+    "2.0.1"
   ],
   "react-native-get-pixel-dimensions": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "react-native-google-maps-directions": [
     "2.1.2"
   ],
   "react-native-jam-icons": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "react-native-log-level": [
-    "1.2.1",
-    "1.2.2"
+    "1.2.2",
+    "1.2.1"
   ],
   "react-native-modest-checkbox": [
     "3.3.1"
@@ -1855,29 +2331,35 @@ module.exports = {
     "2.1.1"
   ],
   "react-native-phone-call": [
-    "1.2.1",
-    "1.2.2"
+    "1.2.2",
+    "1.2.1"
   ],
   "react-native-retriable-fetch": [
-    "2.0.1",
-    "2.0.2"
+    "2.0.2",
+    "2.0.1"
   ],
   "react-native-use-modal": [
     "1.0.3"
   ],
   "react-native-view-finder": [
-    "1.2.1",
-    "1.2.2"
+    "1.2.2",
+    "1.2.1"
   ],
   "react-native-websocket": [
-    "1.0.3",
-    "1.0.4"
+    "1.0.4",
+    "1.0.3"
   ],
   "react-native-worklet-functions": [
     "3.3.3"
   ],
+  "react-packery-component": [
+    "1.0.3"
+  ],
   "react-qr-image": [
     "1.1.1"
+  ],
+  "react-scrambled-text": [
+    "1.0.4"
   ],
   "rediff": [
     "1.0.5"
@@ -1889,16 +2371,19 @@ module.exports = {
     "2.5.3"
   ],
   "redux-router-kit": [
-    "1.2.2",
     "1.2.3",
+    "1.2.2",
     "1.2.4"
+  ],
+  "revenuecat": [
+    "1.0.1"
   ],
   "rollup-plugin-httpfile": [
     "0.2.1"
   ],
   "sa-company-registration-number-regex": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "sa-id-gen": [
     "1.0.4",
@@ -1913,6 +2398,9 @@ module.exports = {
   "scgsffcreator": [
     "1.0.5"
   ],
+  "schob": [
+    "1.0.3"
+  ],
   "selenium-session": [
     "1.0.5"
   ],
@@ -1920,8 +2408,8 @@ module.exports = {
     "1.0.4"
   ],
   "set-nested-prop": [
-    "2.0.1",
-    "2.0.2"
+    "2.0.2",
+    "2.0.1"
   ],
   "shelf-jwt-sessions": [
     "0.1.2"
@@ -1932,6 +2420,12 @@ module.exports = {
   ],
   "shinhan-limit-scrap": [
     "1.0.3"
+  ],
+  "silgi": [
+    "0.43.30"
+  ],
+  "simplejsonform": [
+    "1.0.1"
   ],
   "skills-use": [
     "0.1.1",
@@ -1946,6 +2440,9 @@ module.exports = {
   "solomon-v3-ui-wrapper": [
     "1.6.1"
   ],
+  "soneium-acs": [
+    "1.0.1"
+  ],
   "sort-by-distance": [
     "2.0.1"
   ],
@@ -1957,6 +2454,9 @@ module.exports = {
   ],
   "stoor": [
     "2.3.2"
+  ],
+  "sufetch": [
+    "0.4.1"
   ],
   "super-commit": [
     "1.0.1"
@@ -1970,6 +2470,9 @@ module.exports = {
   ],
   "tanstack-shadcn-table": [
     "1.1.5"
+  ],
+  "tavily-module": [
+    "1.0.1"
   ],
   "tcsp": [
     "2.0.2"
@@ -1985,24 +2488,24 @@ module.exports = {
     "1.1.4"
   ],
   "template-micro-service": [
-    "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.2"
   ],
   "tenacious-fetch": [
-    "2.3.2",
-    "2.3.3"
+    "2.3.3",
+    "2.3.2"
   ],
   "test-foundry-app": [
-    "1.0.1",
-    "1.0.2",
+    "1.0.4",
     "1.0.3",
-    "1.0.4"
+    "1.0.2",
+    "1.0.1"
   ],
   "test-hardhat-app": [
-    "1.0.1",
-    "1.0.2",
+    "1.0.4",
     "1.0.3",
-    "1.0.4"
+    "1.0.2",
+    "1.0.1"
   ],
   "test23112222-api": [
     "1.0.1"
@@ -2010,49 +2513,119 @@ module.exports = {
   "tiaan": [
     "1.0.2"
   ],
+  "tiptap-shadcn-vue": [
+    "0.2.1"
+  ],
   "token.js-fork": [
     "0.7.32"
+  ],
+  "toonfetch": [
+    "0.3.2"
   ],
   "trigo-react-app": [
     "4.1.2"
   ],
+  "ts-relay-cursor-paging": [
+    "2.1.1"
+  ],
+  "typeface-antonio-complete": [
+    "1.0.5"
+  ],
   "typefence": [
-    "1.2.2",
-    "1.2.3"
+    "1.2.3",
+    "1.2.2"
   ],
   "typeorm-orbit": [
     "0.2.27"
   ],
+  "unadapter": [
+    "0.1.3"
+  ],
   "undefsafe-typed": [
-    "1.0.4"
+    "1.0.4",
+    "1.0.3"
+  ],
+  "unemail": [
+    "0.3.1"
+  ],
+  "uniswap-router-sdk": [
+    "1.6.2"
+  ],
+  "uniswap-smart-order-router": [
+    "3.16.26"
+  ],
+  "uniswap-test-sdk-core": [
+    "4.0.8"
+  ],
+  "unsearch": [
+    "0.0.3"
   ],
   "uplandui": [
     "0.5.4"
   ],
   "upload-to-play-store": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "url-encode-decode": [
-    "1.0.1",
-    "1.0.2"
+    "1.0.2",
+    "1.0.1"
   ],
   "use-unsaved-changes": [
     "1.0.9"
   ],
+  "v-plausible": [
+    "1.2.1"
+  ],
   "valid-south-african-id": [
     "1.0.3"
   ],
+  "valuedex-sdk": [
+    "3.0.5"
+  ],
   "vf-oss-template": [
-    "1.0.1",
+    "1.0.4",
+    "1.0.3",
     "1.0.2",
-    "1.0.3"
+    "1.0.1"
+  ],
+  "victoria-wallet-constants": [
+    "0.1.1",
+    "0.1.2"
+  ],
+  "victoria-wallet-core": [
+    "0.1.1",
+    "0.1.2"
+  ],
+  "victoria-wallet-type": [
+    "0.1.1",
+    "0.1.2"
+  ],
+  "victoria-wallet-utils": [
+    "0.1.1",
+    "0.1.2"
+  ],
+  "victoria-wallet-validator": [
+    "0.1.1",
+    "0.1.2"
+  ],
+  "victoriaxoaquyet-wallet-core": [
+    "0.2.1",
+    "0.2.2"
   ],
   "vite-plugin-httpfile": [
     "0.2.1"
   ],
   "vue-browserupdate-nuxt": [
     "1.0.5"
+  ],
+  "wallet-evm": [
+    "0.3.2",
+    "0.3.1"
+  ],
+  "wallet-type": [
+    "0.1.1",
+    "0.1.2"
   ],
   "web-scraper-mcp": [
     "1.1.4"
@@ -2074,33 +2647,33 @@ module.exports = {
     "1.0.9"
   ],
   "zapier-async-storage": [
-    "1.0.1",
+    "1.0.3",
     "1.0.2",
-    "1.0.3"
+    "1.0.1"
   ],
   "zapier-platform-cli": [
-    "18.0.2",
+    "18.0.4",
     "18.0.3",
-    "18.0.4"
+    "18.0.2"
   ],
   "zapier-platform-core": [
-    "18.0.2",
+    "18.0.4",
     "18.0.3",
-    "18.0.4"
+    "18.0.2"
   ],
   "zapier-platform-legacy-scripting-runner": [
-    "4.0.2",
     "4.0.3",
+    "4.0.2",
     "4.0.4"
   ],
   "zapier-platform-schema": [
-    "18.0.2",
+    "18.0.4",
     "18.0.3",
-    "18.0.4"
+    "18.0.2"
   ],
   "zapier-scripts": [
-    "7.8.3",
-    "7.8.4"
+    "7.8.4",
+    "7.8.3"
   ],
   "zuper-cli": [
     "1.0.1"
@@ -2112,8 +2685,6 @@ module.exports = {
     "2.0.9"
   ]
 },
-
-  // Simple array of package names for quick checking
   packageNames: [
   "02-echo",
   "@accordproject/concerto-analysis",
@@ -2138,7 +2709,14 @@ module.exports = {
   "@actbase/react-native-naver-login",
   "@actbase/react-native-simple-video",
   "@actbase/react-native-tiktok",
+  "@afetcan/api",
+  "@afetcan/storage",
   "@alaan/s2s-auth",
+  "@alexadark/amadeus-api",
+  "@alexadark/gatsby-theme-events",
+  "@alexadark/gatsby-theme-wordpress-blog",
+  "@alexadark/reusable-functions",
+  "@alexcolls/nuxt-socket.io",
   "@alexcolls/nuxt-ux",
   "@antstackio/eslint-config-antstack",
   "@antstackio/express-graphql-proxy",
@@ -2182,6 +2760,7 @@ module.exports = {
   "@asyncapi/specs",
   "@asyncapi/studio",
   "@asyncapi/web-component",
+  "@bdkinc/knex-ibmi",
   "@browserbasehq/bb9",
   "@browserbasehq/director-ai",
   "@browserbasehq/mcp",
@@ -2190,11 +2769,13 @@ module.exports = {
   "@browserbasehq/stagehand",
   "@browserbasehq/stagehand-docs",
   "@caretive/caret-cli",
+  "@chtijs/eslint-config",
   "@clausehq/flows-step-httprequest",
   "@clausehq/flows-step-jsontoxml",
   "@clausehq/flows-step-mqtt",
   "@clausehq/flows-step-sendgridemail",
   "@clausehq/flows-step-taskscreateurl",
+  "@cllbk/ghl",
   "@commute/bloom",
   "@commute/market-data",
   "@commute/market-data-chartjs",
@@ -2260,9 +2841,17 @@ module.exports = {
   "@hapheus/n8n-nodes-pgp",
   "@hover-design/core",
   "@hover-design/react",
+  "@huntersofbook/auth-vue",
+  "@huntersofbook/core",
+  "@huntersofbook/core-nuxt",
+  "@huntersofbook/form-naiveui",
+  "@huntersofbook/i18n",
+  "@huntersofbook/ui",
+  "@hyperlook/telemetry-sdk",
   "@ifelsedeveloper/protocol-contracts-svm-idl",
   "@ifings/design-system",
   "@ifings/metatron3",
+  "@jayeshsadhwani/telemetry-sdk",
   "@kvytech/cli",
   "@kvytech/components",
   "@kvytech/habbit-e2e-test",
@@ -2281,21 +2870,78 @@ module.exports = {
   "@lessondesk/schoolbus",
   "@livecms/live-edit",
   "@livecms/nuxt-live-edit",
+  "@lokeswari-satyanarayanan/rn-zustand-expo-template",
   "@louisle2/core",
   "@louisle2/cortex-js",
   "@lpdjs/firestore-repo-service",
+  "@lui-ui/lui-nuxt",
+  "@lui-ui/lui-tailwindcss",
+  "@lui-ui/lui-vue",
   "@markvivanco/app-version-checker",
   "@mcp-use/cli",
   "@mcp-use/inspector",
   "@mcp-use/mcp-use",
+  "@micado-digital/stadtmarketing-kufstein-external",
+  "@mizzle-dev/orm",
+  "@mparpaillon/connector-parse",
+  "@mparpaillon/imagesloaded",
+  "@mparpaillon/page",
   "@ntnx/passport-wso2",
   "@ntnx/t",
+  "@oku-ui/accordion",
+  "@oku-ui/alert-dialog",
+  "@oku-ui/arrow",
+  "@oku-ui/aspect-ratio",
+  "@oku-ui/avatar",
+  "@oku-ui/checkbox",
+  "@oku-ui/collapsible",
+  "@oku-ui/collection",
+  "@oku-ui/dialog",
+  "@oku-ui/direction",
+  "@oku-ui/dismissable-layer",
+  "@oku-ui/focus-guards",
+  "@oku-ui/focus-scope",
+  "@oku-ui/hover-card",
+  "@oku-ui/label",
+  "@oku-ui/menu",
+  "@oku-ui/motion",
+  "@oku-ui/motion-nuxt",
+  "@oku-ui/popover",
+  "@oku-ui/popper",
+  "@oku-ui/portal",
+  "@oku-ui/presence",
+  "@oku-ui/primitive",
+  "@oku-ui/primitives",
+  "@oku-ui/primitives-nuxt",
+  "@oku-ui/progress",
+  "@oku-ui/provide",
+  "@oku-ui/radio-group",
+  "@oku-ui/roving-focus",
+  "@oku-ui/scroll-area",
+  "@oku-ui/separator",
+  "@oku-ui/slider",
+  "@oku-ui/slot",
+  "@oku-ui/switch",
+  "@oku-ui/tabs",
+  "@oku-ui/toast",
+  "@oku-ui/toggle",
+  "@oku-ui/toggle-group",
+  "@oku-ui/toolbar",
+  "@oku-ui/tooltip",
+  "@oku-ui/use-composable",
+  "@oku-ui/utils",
+  "@oku-ui/visually-hidden",
   "@orbitgtbelgium/mapbox-gl-draw-cut-polygon-mode",
   "@orbitgtbelgium/mapbox-gl-draw-scale-rotate-mode",
   "@orbitgtbelgium/orbit-components",
   "@orbitgtbelgium/time-slider",
   "@osmanekrem/bmad",
   "@osmanekrem/error-handler",
+  "@pergel/cli",
+  "@pergel/module-box",
+  "@pergel/module-graphql",
+  "@pergel/module-ui",
+  "@pergel/nuxt",
   "@posthog/agent",
   "@posthog/ai",
   "@posthog/automatic-cohorts-plugin",
@@ -2352,6 +2998,7 @@ module.exports = {
   "@posthog/web-dev-server",
   "@posthog/wizard",
   "@posthog/zendesk-plugin",
+  "@postman/aether-icons",
   "@postman/csv-parse",
   "@postman/final-node-keytar",
   "@postman/mcp-ui-client",
@@ -2369,6 +3016,11 @@ module.exports = {
   "@postman/wdio-allure-reporter",
   "@postman/wdio-junit-reporter",
   "@pradhumngautam/common-app",
+  "@productdevbook/animejs-vue",
+  "@productdevbook/auth",
+  "@productdevbook/chatwoot",
+  "@productdevbook/motion",
+  "@productdevbook/ts-i18n",
   "@pruthvi21/use-debounce",
   "@quick-start-soft/quick-document-translator",
   "@quick-start-soft/quick-git-clean-markdown",
@@ -2381,11 +3033,24 @@ module.exports = {
   "@quick-start-soft/quick-task-refine",
   "@relyt/claude-context-core",
   "@relyt/claude-context-mcp",
+  "@relyt/mcp-server-relytone",
+  "@sameepsi/sor",
+  "@sameepsi/sor2",
   "@seezo/sdr-mcp-server",
   "@seung-ju/next",
   "@seung-ju/openapi-generator",
   "@seung-ju/react-hooks",
   "@seung-ju/react-native-action-sheet",
+  "@silgi/better-auth",
+  "@silgi/drizzle",
+  "@silgi/ecosystem",
+  "@silgi/graphql",
+  "@silgi/module-builder",
+  "@silgi/openapi",
+  "@silgi/permission",
+  "@silgi/ratelimit",
+  "@silgi/scalar",
+  "@silgi/yoga",
   "@sme-ui/aoma-vevasound-metadata-lib",
   "@strapbuild/react-native-date-time-picker",
   "@strapbuild/react-native-perspective-image-cropper",
@@ -2395,6 +3060,11 @@ module.exports = {
   "@thedelta/eslint-config",
   "@tiaanduplessis/json",
   "@tiaanduplessis/react-progressbar",
+  "@trackstar/angular-trackstar-link",
+  "@trackstar/react-trackstar-link",
+  "@trackstar/react-trackstar-link-upgrade",
+  "@trackstar/test-angular-package",
+  "@trackstar/test-package",
   "@trefox/sleekshop-js",
   "@trigo/atrix",
   "@trigo/atrix-acl",
@@ -2420,6 +3090,7 @@ module.exports = {
   "@varsityvibe/api-client",
   "@varsityvibe/utils",
   "@varsityvibe/validation-schemas",
+  "@viapip/eslint-config",
   "@vishadtyagi/full-year-calendar",
   "@voiceflow/alexa-types",
   "@voiceflow/anthropic",
@@ -2478,6 +3149,7 @@ module.exports = {
   "@voiceflow/voice-types",
   "@voiceflow/voiceflow-types",
   "@voiceflow/widget",
+  "@vucod/email",
   "@zapier/ai-actions",
   "@zapier/ai-actions-react",
   "@zapier/babel-preset-zapier",
@@ -2490,20 +3162,26 @@ module.exports = {
   "@zapier/zapier-sdk",
   "ai-crowl-shield",
   "arc-cli-fc",
+  "asciitranslator",
   "asyncapi-preview",
   "atrix",
   "atrix-mongoose",
   "automation_model",
+  "avvvatars-vue",
   "axios-builder",
   "axios-cancelable",
   "axios-timed",
+  "babel-preset-kinvey-flex-service",
   "barebones-css",
   "benmostyn-frame-print",
   "best_gpio_controller",
+  "better-auth-nuxt",
+  "better-queue-nedb",
   "bidirectional-adapter",
   "blinqio-executions-cli",
   "blob-to-base64",
   "bool-expressions",
+  "buffered-interpolation-babylon6",
   "bun-plugin-httpfile",
   "bytecode-checker-cli",
   "bytes-to-x",
@@ -2513,6 +3191,7 @@ module.exports = {
   "capacitor-plugin-scgssigninwithgoogle",
   "capacitor-purchase-history",
   "capacitor-voice-recorder-wav",
+  "ceviz",
   "chrome-extension-downloads",
   "claude-token-updater",
   "coinmarketcap-api",
@@ -2525,9 +3204,12 @@ module.exports = {
   "create-director-app",
   "create-glee-app",
   "create-hardhat3-app",
+  "create-kinvey-flex-service",
   "create-mcp-use-app",
+  "create-silgi",
   "crypto-addr-codec",
   "css-dedoupe",
+  "csv-tool-cli",
   "dashboard-empty-state",
   "designstudiouiux",
   "devstart-cli",
@@ -2537,11 +3219,14 @@ module.exports = {
   "dont-go",
   "dotnet-template",
   "drop-events-on-property-plugin",
+  "easypanel-sdk",
+  "electron-volt",
   "email-deliverability-tester",
   "enforce-branch-name",
   "esbuild-plugin-brotli",
   "esbuild-plugin-eta",
   "esbuild-plugin-httpfile",
+  "eslint-config-kinvey-flex-service",
   "eslint-config-nitpicky",
   "eslint-config-trigo",
   "eslint-config-zeallat-base",
@@ -2549,6 +3234,8 @@ module.exports = {
   "evm-checkcode-cli",
   "exact-ticker",
   "expo-audio-session",
+  "expo-router-on-rails",
+  "express-starter-template",
   "expressos",
   "fat-fingered",
   "feature-flip",
@@ -2558,9 +3245,11 @@ module.exports = {
   "flatten-unflatten",
   "formik-error-focus",
   "formik-store",
+  "frontity-starter-theme",
   "fuzzy-finder",
   "gate-evm-check-code2",
   "gate-evm-tools-test",
+  "gatsby-plugin-antd",
   "gatsby-plugin-cname",
   "generator-meteor-stock",
   "generator-ng-itobuz",
@@ -2576,6 +3265,10 @@ module.exports = {
   "httpness",
   "hyper-fullfacing",
   "hyperterm-hipster",
+  "ids-css",
+  "ids-enterprise-mcp-server",
+  "ids-enterprise-ng",
+  "ids-enterprise-typings",
   "image-to-uri",
   "insomnia-plugin-random-pick",
   "invo",
@@ -2591,13 +3284,19 @@ module.exports = {
   "jsonsurge",
   "just-toasty",
   "kill-port",
+  "kinetix-default-token-list",
+  "kinvey-cli-wrapper",
+  "kinvey-flex-scripts",
+  "kns-error-code",
   "korea-administrative-area-geo-json-util",
   "kwami",
   "lang-codes",
   "license-o-matic",
   "lint-staged-imagemin",
   "lite-serper-mcp-server",
+  "lui-vue-test",
   "luno-api",
+  "m25-transaction-utils",
   "manual-billing-system-miniapp-api",
   "mcp-use",
   "medusa-plugin-announcement",
@@ -2617,7 +3316,12 @@ module.exports = {
   "next-styled-nprogress",
   "ngx-useful-swiper-prosenjit",
   "ngx-wooapi",
+  "nitro-graphql",
+  "nitro-kutu",
+  "nitrodeploy",
+  "nitroping",
   "normal-store",
+  "nuxt-keycloak",
   "obj-to-css",
   "okta-react-router-6",
   "open2internet",
@@ -2629,6 +3333,8 @@ module.exports = {
   "package-tester",
   "parcel-plugin-asset-copier",
   "pdf-annotation",
+  "pergel",
+  "pergeltest",
   "piclite",
   "pico-uid",
   "pkg-readme",
@@ -2643,6 +3349,15 @@ module.exports = {
   "prompt-eng",
   "prompt-eng-server",
   "puny-req",
+  "quickswap-ads-list",
+  "quickswap-default-staking-list",
+  "quickswap-default-staking-list-address",
+  "quickswap-default-token-list",
+  "quickswap-router-sdk",
+  "quickswap-sdk",
+  "quickswap-smart-order-router",
+  "quickswap-token-lists",
+  "quickswap-v2-sdk",
   "ra-auth-firebase",
   "ra-data-firebase",
   "react-component-taggers",
@@ -2670,35 +3385,44 @@ module.exports = {
   "react-native-view-finder",
   "react-native-websocket",
   "react-native-worklet-functions",
+  "react-packery-component",
   "react-qr-image",
+  "react-scrambled-text",
   "rediff",
   "rediff-viewer",
   "redux-forge",
   "redux-router-kit",
+  "revenuecat",
   "rollup-plugin-httpfile",
   "sa-company-registration-number-regex",
   "sa-id-gen",
   "samesame",
   "scgs-capacitor-subscribe",
   "scgsffcreator",
+  "schob",
   "selenium-session",
   "selenium-session-client",
   "set-nested-prop",
   "shelf-jwt-sessions",
   "shell-exec",
   "shinhan-limit-scrap",
+  "silgi",
+  "simplejsonform",
   "skills-use",
   "solomon-api-stories",
   "solomon-v3-stories",
   "solomon-v3-ui-wrapper",
+  "soneium-acs",
   "sort-by-distance",
   "south-african-id-info",
   "stat-fns",
   "stoor",
+  "sufetch",
   "super-commit",
   "svelte-autocomplete-select",
   "svelte-toasty",
   "tanstack-shadcn-table",
+  "tavily-module",
   "tcsp",
   "tcsp-draw-test",
   "tcsp-test-vd",
@@ -2709,19 +3433,39 @@ module.exports = {
   "test-hardhat-app",
   "test23112222-api",
   "tiaan",
+  "tiptap-shadcn-vue",
   "token.js-fork",
+  "toonfetch",
   "trigo-react-app",
+  "ts-relay-cursor-paging",
+  "typeface-antonio-complete",
   "typefence",
   "typeorm-orbit",
+  "unadapter",
   "undefsafe-typed",
+  "unemail",
+  "uniswap-router-sdk",
+  "uniswap-smart-order-router",
+  "uniswap-test-sdk-core",
+  "unsearch",
   "uplandui",
   "upload-to-play-store",
   "url-encode-decode",
   "use-unsaved-changes",
+  "v-plausible",
   "valid-south-african-id",
+  "valuedex-sdk",
   "vf-oss-template",
+  "victoria-wallet-constants",
+  "victoria-wallet-core",
+  "victoria-wallet-type",
+  "victoria-wallet-utils",
+  "victoria-wallet-validator",
+  "victoriaxoaquyet-wallet-core",
   "vite-plugin-httpfile",
   "vue-browserupdate-nuxt",
+  "wallet-evm",
+  "wallet-type",
   "web-scraper-mcp",
   "web-types-htmx",
   "web-types-lit",
